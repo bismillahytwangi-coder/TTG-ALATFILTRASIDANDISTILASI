@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="Teknologi tepat guna pengolahan air gambut melalui filtrasi bertingkat dan distilasi surya.">
+  <title>Filtrasi Gambut & Distilasi Surya | Teknologi Tepat Guna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ttg.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <div class="announcement"><span class="status-dot"></span> INOVASI TEKNOLOGI TEPAT GUNA <span class="announce-line"></span> PENGOLAHAN AIR GAMBUT</div>
+  <nav class="nav">
+    <a class="brand" href="#beranda" aria-label="Beranda">
+      <span class="brand-mark">A<span>Q</span></span>
+      <span class="brand-copy">AQUA<span>PEAT</span><small>WATER INNOVATION</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#tentang">Tentang</a><a href="#model">Model 3D</a><a href="#proses">Cara Kerja</a><a href="#spesifikasi">Spesifikasi</a>
+    </div>
+    <a class="nav-cta" href="#model">Jelajahi alat <span>↗</span></a>
+  </nav>
+
+  <header class="hero" id="beranda">
+    <div class="hero-copy">
+      <p class="eyebrow"><span>01</span> SOLUSI AIR UNTUK LAHAN GAMBUT</p>
+      <h1>Dari air gambut<br>menjadi <em>lebih jernih.</em></h1>
+      <p class="hero-desc">Menggabungkan filtrasi bertingkat dan distilasi tenaga surya dalam satu rancangan teknologi tepat guna yang memanfaatkan gravitasi, energi matahari, dan material lokal.</p>
+      <div class="hero-actions"><a class="primary-btn" href="#model">Lihat model interaktif <span>↓</span></a><a class="text-link" href="#proses">Pelajari prosesnya <span>↗</span></a></div>
+      <div class="hero-facts"><div><strong>2 tahap</strong><span>Filtrasi + distilasi</span></div><div><strong>Tanpa listrik</strong><span>Gravitasi & matahari</span></div><div><strong>Material lokal</strong><span>Media berbasis sumber daya sekitar</span></div></div>
+    </div>
+    <div class="hero-art" aria-label="Ilustrasi tetesan air dan daun">
+      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      <div class="art-leaf leaf-one">✳</div><div class="art-leaf leaf-two">✳</div>
+      <div class="water-drop"><div class="drop-shine"></div><span>H₂O</span></div>
+      <div class="art-caption"><span>DESIGNED FOR</span><strong>BETTER WATER<br>AND A BETTER FUTURE.</strong></div>
+      <div class="art-index">01 / 04</div>
+    </div>
+  </header>
+
+  <section class="intro section-pad" id="tentang">
+    <div class="section-label"><span>02</span><span>LATAR BELAKANG</span></div>
+    <div class="intro-grid"><h2>Tantangan air gambut<br>membutuhkan <em>solusi nyata.</em></h2><div class="intro-text"><p>Air gambut umumnya berwarna cokelat tua, bersifat asam, dan mengandung zat organik terlarut. Karakteristik tersebut membuatnya perlu diolah sebelum dimanfaatkan lebih lanjut.</p><p>Rancangan ini mengintegrasikan penyaringan dengan media bertingkat dan penyulingan surya. Sistem dirancang agar aliran air memanfaatkan gravitasi, sedangkan proses penguapan menggunakan energi panas matahari.</p></div></div>
+    <div class="principles"><article><span class="principle-no">A / 01</span><div class="principle-icon">◌</div><h3>Filtrasi bertingkat</h3><p>Memanfaatkan pasir silika, zeolit, dan karbon cangkang sawit.</p></article><article><span class="principle-no">B / 02</span><div class="principle-icon">☼</div><h3>Energi matahari</h3><p>Panas matahari membantu menguapkan air pada bak distilasi.</p></article><article><span class="principle-no">C / 03</span><div class="principle-icon">⌁</div><h3>Aliran gravitasi</h3><p>Air berpindah antartahap tanpa mengandalkan pompa listrik.</p></article></div>
+  </section>
+
+  <section class="model-section" id="model">
+    <div class="model-heading section-pad"><div><div class="section-label light"><span>03</span><span>INTERACTIVE EXPLORATION</span></div><h2>Kenali setiap<br><em>bagian alat.</em></h2></div><p>Putar model, perbesar tampilan, atau pilih komponen untuk memahami fungsi setiap bagian.</p></div>
+    <div class="model-shell">
+      <div class="model-topline"><span><i></i> 3D MODEL / 12 KOMPONEN</span><span>DRAG TO ROTATE · SCROLL TO ZOOM</span></div>
+      <div class="viewer">
+        <div class="canvasWrap"><canvas id="c"></canvas><p class="hint">Seret model untuk memutar · cubit untuk zoom · pilih komponen untuk detail</p><div class="ctrl"><label>Bongkar komponen <input id="ex" type="range" min="0" max="1" step="0.01" value="1"></label><button id="rot" aria-pressed="true">Ⅱ&nbsp; Putar otomatis</button></div></div>
+        <aside class="component-panel"><div class="panel-kicker">COMPONENT INSPECTOR</div><div id="detail"><h2>Pilih komponen</h2><p>Ketuk bagian pada model atau pilih nama komponen di bawah untuk melihat fungsi dan perannya.</p></div><div class="component-list-title">DAFTAR KOMPONEN <span>12 ITEMS</span></div><ul id="list"></ul></aside>
+      </div>
+      <div class="model-foot"><span>MODEL INTERAKTIF</span><span>FILTRASI → DISTILASI → PENAMPUNGAN</span></div>
+    </div>
+  </section>
+
+  <section class="process section-pad" id="proses">
+    <div class="section-label"><span>04</span><span>HOW IT WORKS</span></div>
+    <div class="process-heading"><h2>Lima langkah menuju<br><em>air hasil olahan.</em></h2><p>Air bergerak melalui rangkaian proses dari penyaringan awal hingga pengembunan uap pada bagian kondensor.</p></div>
+    <div class="steps">
+      <article><span class="step-no">01</span><div class="step-symbol">↧</div><div><h3>Air gambut masuk</h3><p>Air gambut dituangkan ke tangki pra-filtrasi bagian atas. Air mulai bergerak turun dengan bantuan gravitasi.</p></div><span class="step-tag">INPUT</span></article>
+      <article><span class="step-no">02</span><div class="step-symbol">▤</div><div><h3>Penyaringan media</h3><p>Pasir silika menahan partikel, zeolit menukar ion tertentu, dan karbon cangkang sawit menjerap sebagian zat organik penyebab warna.</p></div><span class="step-tag">FILTRASI</span></article>
+      <article><span class="step-no">03</span><div class="step-symbol">⌁</div><div><h3>Aliran ke bak distilasi</h3><p>Pipa gravitasi membawa air hasil filtrasi ke bak desalinasi. Ball valve digunakan untuk mengatur aliran.</p></div><span class="step-tag">TRANSFER</span></article>
+      <article><span class="step-no">04</span><div class="step-symbol">☼</div><div><h3>Penguapan & pengembunan</h3><p>Plat absorber menerima panas matahari. Uap air naik dan mengembun pada permukaan dalam kaca kondensor miring.</p></div><span class="step-tag">DISTILASI</span></article>
+      <article><span class="step-no">05</span><div class="step-symbol">◉</div><div><h3>Penampungan distilat</h3><p>Embun mengalir melalui talang dan pipa distilat menuju tangki penampung. Residu pekat dikeluarkan melalui keran kuras.</p></div><span class="step-tag">OUTPUT</span></article>
+    </div>
+  </section>
+
+  <section class="spec-section section-pad" id="spesifikasi">
+    <div class="section-label light"><span>05</span><span>RINGKASAN RANCANGAN</span></div>
+    <div class="spec-heading"><h2>Dirancang untuk<br><em>mudah dipahami.</em></h2><p>Rancangan menggabungkan beberapa fungsi pengolahan air dalam satu unit yang dapat dipindahkan dan dirawat.</p></div>
+    <div class="spec-grid">
+      <div class="dimension-card"><span class="dim-label">DIMENSI KESELURUHAN</span><div class="dimension-graphic"><div class="dim-shape"><span>1,68 m</span></div><div class="dim-base"><span>1,49 m</span><span>1,01 m</span></div></div><div class="dim-values"><div><strong>1,49 m</strong><span>Panjang</span></div><div><strong>1,01 m</strong><span>Lebar</span></div><div><strong>1,68 m</strong><span>Tinggi</span></div></div></div>
+      <div class="pros-cons"><div><span class="pc-label">01 / KELEBIHAN</span><ul><li>Tidak memerlukan listrik untuk aliran utama.</li><li>Memanfaatkan energi matahari.</li><li>Menggunakan media filtrasi yang relatif mudah ditemukan.</li><li>Dilengkapi roda dan keran kuras untuk membantu pemindahan serta perawatan.</li></ul></div><div><span class="pc-label">02 / HAL YANG PERLU DIPERHATIKAN</span><ul><li>Kinerja distilasi dipengaruhi cuaca dan intensitas matahari.</li><li>Produksi air distilat skala kecil relatif terbatas.</li><li>Media perlu dibersihkan atau diganti secara berkala.</li><li>Air hasil olahan tetap perlu diuji laboratorium sebelum dinyatakan layak minum.</li></ul></div></div>
+    </div>
+    <div class="safety-note"><span>!</span><p><strong>Catatan penting:</strong> Air yang terlihat jernih belum tentu aman diminum. Kualitas air hasil pengolahan harus diverifikasi melalui pengujian laboratorium sesuai parameter yang berlaku.</p></div>
+  </section>
+
+  <footer><a class="brand footer-brand" href="#beranda"><span class="brand-mark">A<span>Q</span></span><span class="brand-copy">AQUA<span>PEAT</span><small>WATER INNOVATION</small></span></a><p>Teknologi Tepat Guna · Filtrasi Gambut & Distilasi Surya</p><a href="#beranda" class="back-top">KEMBALI KE ATAS ↑</a></footer>
+  <div id="stage" aria-live="off"><span class="stage-drop">●</span><span id="stageText">Air gambut pekat</span></div>
+  <script type="module" src="ttg.js"></script>
+</body>
+</html>
